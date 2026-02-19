@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+chroma/
+run_output.txt
+requirements-rerank311.txt
